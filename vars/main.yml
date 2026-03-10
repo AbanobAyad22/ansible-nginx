@@ -1,0 +1,4 @@
+---
+# vars file for nginx
+    nginx_port: 9090   # change this to whatever port you want
+    greeting: "hello"
